@@ -13,7 +13,7 @@
   
   <text x="60.0" y="138.9" font-family="BigShouldersDisplay-800" font-size="104" fill="#eef3f7" text-anchor="start" letter-spacing="-1.04">LANGUAGES</text>
   <text x="64.0" y="190.9" font-family="JetBrainsMono-Medium" font-size="19" fill="#8a9aab" text-anchor="start">Share of code bytes in my repos</text><text x="64.0" y="220.9" font-family="JetBrainsMono-Medium" font-size="19" fill="#8a9aab" text-anchor="start">pushed in the last 12 months,</text><text x="64.0" y="250.9" font-family="JetBrainsMono-Medium" font-size="19" fill="#8a9aab" text-anchor="start">public and private.</text>
-  <text x="64.0" y="332.0" font-family="JetBrainsMono-Medium" font-size="18" fill="#8a9aab" text-anchor="start">updated 2026-11-23</text>
+  <text x="64.0" y="332.0" font-family="JetBrainsMono-Medium" font-size="18" fill="#8a9aab" text-anchor="start">updated 2026-11-30</text>
   <line x1="508" x2="508" y1="40" y2="344" stroke="#223040" stroke-width="1"/>
   
   <text x="548.0" y="86.0" font-family="JetBrainsMono-Medium" font-size="18" fill="#eef3f7" text-anchor="start">C++</text>
