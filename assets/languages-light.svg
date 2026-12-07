@@ -13,7 +13,7 @@
   
   <text x="60.0" y="138.9" font-family="BigShouldersDisplay-800" font-size="104" fill="#15191e" text-anchor="start" letter-spacing="-1.04">LANGUAGES</text>
   <text x="64.0" y="190.9" font-family="JetBrainsMono-Medium" font-size="19" fill="#5e594f" text-anchor="start">Share of code bytes in my repos</text><text x="64.0" y="220.9" font-family="JetBrainsMono-Medium" font-size="19" fill="#5e594f" text-anchor="start">pushed in the last 12 months,</text><text x="64.0" y="250.9" font-family="JetBrainsMono-Medium" font-size="19" fill="#5e594f" text-anchor="start">public and private.</text>
-  <text x="64.0" y="332.0" font-family="JetBrainsMono-Medium" font-size="18" fill="#5e594f" text-anchor="start">updated 2026-11-30</text>
+  <text x="64.0" y="332.0" font-family="JetBrainsMono-Medium" font-size="18" fill="#5e594f" text-anchor="start">updated 2026-12-07</text>
   <line x1="508" x2="508" y1="40" y2="344" stroke="#cfc7b5" stroke-width="1"/>
   
   <text x="548.0" y="86.0" font-family="JetBrainsMono-Medium" font-size="18" fill="#15191e" text-anchor="start">C++</text>
@@ -42,7 +42,7 @@
   <text x="1136.0" y="256.0" font-family="JetBrainsMono-Medium" font-size="18" fill="#5e594f" text-anchor="end">4.3%</text>
   <text x="548.0" y="290.0" font-family="JetBrainsMono-Medium" font-size="18" fill="#15191e" text-anchor="start">Rust</text>
   <rect x="676" y="276" width="388" height="16" rx="2" fill="#e3ddcf"/>
-  <rect class="reveal" style="--delay:300ms" x="676" y="276" width="36.4" height="16" rx="2" fill="#ad7e62"/>
+  <rect class="reveal" style="--delay:300ms" x="676" y="276" width="36.5" height="16" rx="2" fill="#ad7e62"/>
   <text x="1136.0" y="290.0" font-family="JetBrainsMono-Medium" font-size="18" fill="#5e594f" text-anchor="end">3.1%</text>
   <text x="548.0" y="324.0" font-family="JetBrainsMono-Medium" font-size="18" fill="#15191e" text-anchor="start">Dart</text>
   <rect x="676" y="310" width="388" height="16" rx="2" fill="#e3ddcf"/>
